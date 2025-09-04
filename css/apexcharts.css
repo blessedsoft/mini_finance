@@ -3,7 +3,7 @@
   user-select: none;
   /* cannot give overflow: hidden as it will crop tooltips which overflow outside chart area */
 }
-
+footer
 
 /* scrollbar is not visible by default for legend, hence forcing the visibility */
 .apexcharts-canvas ::-webkit-scrollbar {
