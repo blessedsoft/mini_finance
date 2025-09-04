@@ -222,3 +222,11 @@ See you in the **LinkedIn network!** 🎉
 
 ### **Assignment Note**  
 This project demonstrates Git operations like clone, pull, push, and creating a Pull Request—a hands-on Mini-Finance tool.
+
+## Footer Dynamic Date
+Footer text is updated with today's date using JavaScript:
+
+```js
+const d = new Date();
+...
+
