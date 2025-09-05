@@ -680,9 +680,18 @@ Bootstrap 5 Dashboard Admin Template
         </script>
 <script>
   document.addEventListener("DOMContentLoaded", function() {
+    // Show deployment date
     const options = { day: '2-digit', month: 'short', year: 'numeric' };
-    const today = new Date().toLocaleDateString('en-GB', options);
-    document.getElementById('deploy-date').textContent = today;
+    document.getElementById('deploy-date').textContent =
+      new Date().toLocaleDateString('en-GB', options);
+
+    // Append commit hash
+    fetch('/REV')
+      .then(r => r.text())
+      .then(hash => {
+        document.getElementById("site-footer").innerText += ` — rev: ${hash.trim()}`;
+      })
+      .catch(err => console.error("REV fetch failed", err));
   });
 </script>
 
